@@ -1,0 +1,2 @@
+-keep public class com.example.library.** { public *; }
+-keepclassmembers class com.example.library.** { public *; }
